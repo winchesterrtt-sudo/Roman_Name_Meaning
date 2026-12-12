@@ -1,0 +1,6 @@
+GitHub_Topics.txt - Roman Cognomina
+Last_Updated: 12/12/2026 16:33
+
+Paste the line below into the Topics box on the repository's About cog (not the SEO keywords: those are for Squarespace).
+
+roman-names cognomen latin ancient-rome roman-history onomastics latin-names etymology epigraphy digital-humanities searchable-database open-data cc-by-sa javascript

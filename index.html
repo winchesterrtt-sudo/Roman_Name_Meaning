@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Names and their Meanings - praenomina, nomina and cognomina</title>
+<meta name="description" content="Search 6,496 Roman names: 25 first names (praenomina), 2,562 family names (nomina) and 4,165 surnames (cognomina), from Marcus and Iulius to Felix and Cicero: what each name meant, where it came from, its feminine form and how many people in the Roman names list bore it.">
+<style>
+:root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.4}
+h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
+.intro{color:var(--muted);margin:0 0 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+form .wide{grid-column:1/-1}
+label{font-size:.8em;color:var(--muted);display:block}
+input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
+input[type=checkbox]{width:auto;margin-right:6px}
+button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
+button.alt{background:#fff;color:var(--accent)}
+.btns{display:flex;gap:8px;align-items:end}
+#state{color:var(--muted);margin:6px 0 10px;min-height:1.4em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:.85em;white-space:nowrap}
+tr.hit{cursor:pointer}
+tr.hit:hover,tr.hit.open{background:#faf7f1}
+.num{text-align:right;white-space:nowrap}
+.none{color:var(--muted);font-style:italic}
+.how{background:var(--head);border:1px solid var(--line);border-radius:4px;padding:8px 14px;margin:0 0 14px;font-size:.92em}
+.how ol{margin:6px 0 0 18px;padding:0}
+.tag{display:inline-block;background:var(--head);border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:.8em}
+tr.det td{background:#fcfbf8}
+tr.det p{margin:4px 0}
+.row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#more{width:auto;padding:8px 18px;margin:0}
+footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+footer a,tr.det a{color:var(--accent)}
+@media (max-width:640px){.hide-s{display:none}}
+</style>
+</head>
+<body>
+<h1>Roman Names and their Meanings</h1>
+<p class="intro">6,496 Roman names, in the three parts of a citizen's name: 25 first names (praenomina, such as Marcus or Gaius), 2,562 family names (nomina, such as Iulius or Cornelius) and 4,165 surnames (cognomina, such as Felix or Cicero). Some names were used in more than one way. Many cognomina began as nicknames (Rufus, red-haired; Cicero, chickpea), others record birth order, luck, a place or a god, and from the Empire onwards many were Greek. Search by name or by meaning, filter by part of the name, kind of name or language, and see how many people in the Roman names list bore each one.</p>
+<div class="how"><b>How to use this page</b><ol>
+<li>Type a name in the first box. Feminine forms and other spellings work too: "secunda" finds Secundus, "iulianus" finds Julianus.</li>
+<li>Type an English word in the second box to search the meanings, for example "red", "lucky", "wolf" or "born".</li>
+<li>Narrow the list by part of the name (first name, family name or cognomen), by kind of name (physical trait, character, birth order, luck, place or people, animal or plant, occupation, religious, family form, Greek name) or by language of origin.</li>
+<li>Tick "Only names with a meaning" to hide the names whose meaning has not been written yet.</li>
+<li>Press Search. Pressing Search with every box empty lists every name, the most common first.</li>
+<li>Click a row to see the feminine form, examples of people with the name, Wiktionary's derivation and the sources; click it again to close it.</li>
+<li>The page address changes as you search, so you can copy it to share the same search.</li>
+</ol></div>
+<form id="form">
+  <div class="wide"><label for="q">Name (any spelling or the feminine form)</label><input id="q" type="search" autocomplete="off" placeholder="e.g. felix, rufus, secunda"></div>
+  <div class="wide"><label for="m">Meaning (English words)</label><input id="m" type="search" autocomplete="off" placeholder="e.g. red, lucky, wolf, born"></div>
+  <div><label for="type">Part of the name</label><select id="type"><option value="">Any</option><option value="Praenomen">First name (praenomen)</option><option value="Nomen">Family name (nomen)</option><option value="Cognomen">Surname (cognomen)</option></select></div>
+  <div><label for="cat">Kind of name</label><select id="cat"><option value="">Any</option></select></div>
+  <div><label for="orig">Language of origin</label><select id="orig"><option value="">Any</option></select></div>
+  <div><label for="sort">Sort by</label><select id="sort"><option value="n">Most common first</option><option value="name">Name</option></select></div>
+  <div><label><input id="only" type="checkbox">Only names with a meaning</label></div>
+  <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
+</form>
+<div id="state">Loading...</div>
+<div class="wrap"><table><thead><tr><th>Name</th><th class="hide-s">Part</th><th>Meaning</th><th class="hide-s">Kind of name</th><th class="hide-s">Origin</th><th class="num">People</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button></div>
+<footer>
+Names and counts: the first names, and the family names and cognomina borne by at least five people in <a href="https://www.winchesterrtt.com/roman-names" target="_blank" rel="noopener">People of the Roman World</a>, built from ancient writers and inscriptions (Epigraphic Database Heidelberg, CC BY-SA 4.0; Epigraphik-Datenbank Clauss-Slaby read through the LIST dataset by Kaše, Heřmánková and Sobotková, CC BY 4.0; Epigraphic Database Roma, CC BY 4.0; Roman Inscriptions of Britain, CC BY 4.0). Feminine forms are folded into the masculine name. A name counts as a cognomen only where it is written after a family name, or where it is never a family name. "People" counts records in that list, not every Roman who ever bore the name.<br>
+Meanings: written by hand for the 500 most common cognomina and the first names from the meaning of the Latin or Greek word (Lewis and Short, <i>A Latin Dictionary</i>; Liddell, Scott and Jones, <i>A Greek-English Lexicon</i>) and checked against <a href="https://en.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA 4.0), read through the <a href="https://kaikki.org/" target="_blank" rel="noopener">kaikki.org</a> extract (Wiktextract, by Tatu Ylonen). Derivations shown under "Wiktionary" are Wiktionary's text. About 1,230 more were filled from Wiktionary (from the same Latin word, or from the name they are formed from) and then checked one by one, with about 420 rewritten; each says so under Sources. Most family names have no meaning yet: many are Etruscan or Italic and their origin is unknown. Meanings have not yet been checked against Kajanto, <i>The Latin Cognomina</i> (1965). Where the origin of an old family name is disputed, the page says so.<br>
+&copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. See the LICENSE file for full details.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

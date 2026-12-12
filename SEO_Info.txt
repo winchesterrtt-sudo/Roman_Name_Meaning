@@ -1,0 +1,13 @@
+SEO_Info.txt - Roman Names and their Meanings (Roman_Cognomina project, index.html)
+Last_Updated: 12/12/2026 17:02
+
+Page title: Roman Names and their Meanings - praenomina, nomina and cognomina
+Meta description: Search 6,496 Roman names: 25 first names (praenomina), 2,562 family names (nomina) and 4,165 surnames (cognomina), from Marcus and Iulius to Felix and Cicero: what each name meant, where it came from, its feminine form and how many people in the Roman names list bore it.
+Heading (h1): Roman Names and their Meanings
+Squarespace page address (suggested): https://www.winchesterrtt.com/roman-name-meaning
+Squarespace browser title: Roman Names and their Meanings - praenomina, nomina and cognomina — Winchester Rogue Traders
+GitHub repository (suggested): https://github.com/winchesterrtt-sudo/Roman_Name_Meaning ; GitHub Pages address once published: https://winchesterrtt-sudo.github.io/Roman_Name_Meaning/
+Keywords: Roman praenomen, Roman nomen, Roman first names, Roman cognomen, Roman surnames, Latin names meaning, Roman names, cognomina, Roman nicknames, Latin cognomen meaning, Roman naming conventions, Roman family names, ancient Rome names
+
+Embed code for Squarespace (Code block; check the GitHub address once the repository is published):
+<iframe src="https://winchesterrtt-sudo.github.io/Roman_Name_Meaning/" title="Roman Names and their Meanings" width="100%" height="900" style="border:0;display:block" loading="lazy"></iframe>

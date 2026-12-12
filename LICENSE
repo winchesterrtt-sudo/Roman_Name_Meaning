@@ -1,0 +1,39 @@
+Roman Cognomina - what Roman surnames meant
+Copyright (c) 2026 Mark Vickery
+
+This dataset (the list of cognomina, the data/ folder and the accompanying
+text files) is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt it, including commercially, provided you give
+appropriate credit, indicate if changes were made, and distribute your
+contributions under the same licence.
+
+CHANGES MADE
+The entries were written, selected, merged and annotated by Mark Vickery from
+the sources below. The inscription counts were made by script from the
+databases below and changed from the originals.
+
+SOURCES AND THEIR LICENCES
+- Epigraphic Database Heidelberg (EDH), data release by Aarhus University,
+  Social Dynamics in the Ancient Mediterranean project, Zenodo 7303886 v2.0.
+  Licence: CC BY-SA 4.0. Used for the Inscriptions_Empire, Provinces_Empire and
+  Location_Search_Empire columns (Latin texts that name the god).
+- EDR, Epigraphic Database Roma (Sapienza University of Rome and partners),
+  EpiDoc edition v12, Zenodo 18468635. Licence: CC BY 4.0. Used for the
+  Inscriptions_Empire, Provinces_Empire and Location_Search_Empire columns
+  (Latin texts of Rome and Italy not in EDCS).
+- GIST v1.1, Greek Inscriptions in Space and Time, by Kase, Hermankova and
+  Sobotkova (SDAM, Aarhus University), Zenodo 10139110. Licence: CC BY 4.0;
+  built from PHI Greek Inscriptions (Packard Humanities Institute) and
+  Trismegistos. Used for the same three columns (Greek texts that name the
+  god); names, places, dates and PHI numbers only, no texts reproduced.
+- Roman Inscriptions of Britain (RIB Online),
+  https://romaninscriptionsofbritain.org/ , created by Scott Vanderbilt with
+  Alex Mullen and others. Licence: CC BY 4.0 for the RIB texts. Used for the
+  Inscriptions_Counted and Location_Search columns. No photographs or images
+  were used.
+- Ancient writers and inscriptions, as named in the Ancient_Sources column.
+- Modern reference works for the descriptions. These are used for facts only;
+  no text is reproduced.
