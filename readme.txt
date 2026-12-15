@@ -16,7 +16,7 @@ There is no server and no database. `index.html` and `app.js` read one file, `da
 
 ## Sources and licence
 
-Names and counts come from *People of the Roman World* (ancient writers and inscriptions: EDH, CC BY-SA 4.0; EDCS via LIST, CC BY 4.0; EDR, CC BY 4.0; RIB, CC BY 4.0). Meanings for the 500 most common names are written from the Latin and Greek words (Lewis and Short; Liddell, Scott and Jones), checked against Wiktionary (CC BY-SA 4.0) through kaikki.org; about 1,150 more were filled automatically from Wiktionary and are marked as not reviewed. Licensed CC BY-SA 4.0; see LICENSE.
+Names and counts come from *People of the Roman World* (ancient writers and inscriptions: EDH, CC BY-SA 4.0; EDCS via LIST, CC BY 4.0; EDR, CC BY 4.0; RIB, CC BY 4.0). Meanings for the 500 most common names are written from the Latin and Greek words and checked against Lewis and Short and Liddell, Scott and Jones (Perseus Digital Library, CC BY-SA) and against Wiktionary (CC BY-SA 4.0) through kaikki.org; about 1,900 more were filled from Wiktionary and then checked one by one. Licensed CC BY-SA 4.0; see LICENSE.
 
 ## Updating the site
 
